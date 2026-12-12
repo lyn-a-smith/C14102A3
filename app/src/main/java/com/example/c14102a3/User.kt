@@ -21,9 +21,9 @@ data class User (
         }
     }
 
-    fun updateProfile(username: String, newAge: Int): User {
+    fun updateProfile(newUsername: String, newAge: Int): User {
         return copy(
-            username = username,
+            username = newUsername,
             age = newAge
         )
     }
